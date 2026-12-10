@@ -1,3 +1,7 @@
+# Video Demonstration
+[Light Room](https://drive.google.com/file/d/10H3eVBLkLobF5fKExg5yxhuzT5igl3rj/view?usp=drive_link)
+[Dark Room](https://drive.google.com/file/d/10H3eVBLkLobF5fKExg5yxhuzT5igl3rj/view?usp=drive_link)
+
 # Startup Sequence
 1. Turret calibrates its 2 photoresistors reading to agree on equal amount of incoming light
 2. Turrets rotates through full range and measures ambient light for each sensor
@@ -19,3 +23,5 @@ In tracking the turrets rotates in the direction of the sensor with the higher l
 
 # Future
 Fun project created in a couple hours, plan to add dynamic ambient light data updating and potentially combining with other project such as a mobile hull
+
+(![layout](IMG_4762.png)

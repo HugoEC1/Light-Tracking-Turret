@@ -23,5 +23,6 @@ In tracking the turrets rotates in the direction of the sensor with the higher l
 
 # Future
 Fun project created in a couple hours, plan to add dynamic ambient light data updating and potentially combining with other project such as a mobile hull
-
+\
+\
 ![layout](IMG_4762.png)
